@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Snake Game</h1>
+    <div class="game-container">
+        <div id="start-button" class="game-message visible">
+            <button>Start Game</button>
+        </div>
+        <canvas id="game-board" width="400" height="400"></canvas>
+        <div id="game-message" class="game-message">
+            <p id="message-text">Game Over!</p>
+            <button id="play-again-button">Play Again</button>
+        </div>
+        <div class="game-info">
+            <div class="score">Score: <span id="score">0</span></div>
+        </div>
+    </div>
+    <div id="touch-controls">
+        <button id="up-button">▲</button>
+        <div>
+            <button id="left-button">◄</button>
+            <button id="right-button">►</button>
+        </div>
+        <button id="down-button">▼</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
